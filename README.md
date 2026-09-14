@@ -42,6 +42,7 @@
 | [0049-group-anagrams](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -72,6 +73,7 @@
 | [0049-group-anagrams](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0071-simplify-path) |
 | [0227-basic-calculator-ii](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0394-decode-string) |
 | [1720-crawler-log-folder](https://github.com/Poweramo/my-leetcode-solutions/tree/master/1720-crawler-log-folder) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/Poweramo/my-leetcode-solutions/tree/master/2800-minimum-string-length-after-removing-substrings) |
@@ -168,6 +170,7 @@
 | [0016-3sum-closest](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0883-car-fleet](https://github.com/Poweramo/my-leetcode-solutions/tree/master/0883-car-fleet) |
 ## Sliding Window
 |  |
