@@ -10,8 +10,7 @@ class Solution:
         for i in range(len(nums)):
             num = nums[i];
             searched_num = target - num;
-            searched_num_index = nums_dico.get(searched_num);
-            if (searched_num_index != None and i != searched_num_index):
+            if ((searched_num in nums_dico) and i != nums_dico[searched_num]):
                 indices.extend([i, nums_dico[searched_num]]);
                 break;
 
