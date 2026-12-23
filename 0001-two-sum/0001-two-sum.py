@@ -1,17 +1,18 @@
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
         nums_dico = {};
-        sum_to_target_index_pair = [];
-
-        for i in range(len(nums)):
-            nums_dico[nums[i]] = i;
+        indices = [];
 
         for i in range(len(nums)):
             num = nums[i];
-            diff = target - num;
-            diff_index = nums_dico.get(diff);
+            nums_dico[num] = i;
 
-            if (diff_index != None and diff_index != i):
-                sum_to_target_index_pair.append(i);
-                sum_to_target_index_pair.append(diff_index);
-                return sum_to_target_index_pair;
+        for i in range(len(nums)):
+            num = nums[i];
+            searched_num = target - num;
+            searched_num_index = nums_dico.get(searched_num);
+            if (searched_num_index != None and i != searched_num_index):
+                indices.extend([i, nums_dico[searched_num]]);
+                break;
+
+        return indices;
